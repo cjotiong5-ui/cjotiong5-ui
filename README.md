@@ -125,29 +125,17 @@ A full rental management system for property owners and tenants, paired with a s
 
 ---
 
-## GitHub Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=cjotiong5-ui&theme=shadow_blue&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
 ## 🎮 Play With Me
 
-<details>
-<summary><b>Pac-Man Contribution Graph</b></summary>
-<br/>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/cjotiong5-ui/cjotiong5-ui/pacman-output/pacman-contribution-graph.svg" alt="Pac-Man Contribution Graph" />
+  <img src="https://raw.githubusercontent.com/cjotiong5-ui/cjotiong5-ui/snake-output/snake.svg" alt="GitHub Contribution Snake" width="100%" />
 </p>
-</details>
 
 <details>
-<summary><b>Contribution Snake</b></summary>
+<summary><b>View Pac-Man Contribution Graph</b></summary>
 <br/>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/cjotiong5-ui/cjotiong5-ui/snake-output/snake.svg" alt="GitHub Contribution Snake" />
+  <img src="https://raw.githubusercontent.com/cjotiong5-ui/cjotiong5-ui/pacman-output/pacman-contribution-graph.svg" alt="Pac-Man Contribution Graph" width="100%" />
 </p>
 </details>
 
