@@ -75,7 +75,7 @@ An AI-powered campus assistant web app for PhilCST featuring **Tala**, a smart a
 
 <sub>React / Next.js · Prisma · Supabase PostgreSQL · Vercel · AI Embeddings</sub>
 
-<sub><!-- Add live demo & source links here if public --></sub>
+<sub><a href="https://philcst-ai.vercel.app/">Live demo</a></sub>
 
 </td>
 </tr>
@@ -83,19 +83,19 @@ An AI-powered campus assistant web app for PhilCST featuring **Tala**, a smart a
 <td valign="top">
 
 ### RentEase
-<sub><em>Rental management platform · Public landing site + Owner & Tenant portals</em></sub>
+<sub><em>Rental management system · Static landing website + Owner & Tenant portals</em></sub>
 
-A standalone public landing website for RentEase connected to an existing property owner and tenant rental management system, designed for smooth navigation and clear onboarding for both landlords and renters.
+A full rental management system for property owners and tenants, paired with a standalone static public website for showcasing features and routing users smoothly into the owner and tenant portals.
 
 **What it does**
 
-- Clean public-facing landing page showcasing rental management features
-- Direct routing and portals for property owners and tenants
+- Standalone static landing website for public visitors
+- Integrated property owner and tenant management system
 - Responsive layout across desktop and mobile screens
 
-<sub>HTML · CSS · JavaScript · Full-Stack Integration</sub>
+<sub>React / Next.js · Prisma · Supabase PostgreSQL · Vercel</sub>
 
-<sub><!-- Add live demo & source links here if public --></sub>
+<sub><a href="https://renteaseweb.vercel.app/">Live demo</a></sub>
 
 </td>
 </tr>
@@ -107,35 +107,21 @@ A standalone public landing website for RentEase connected to an existing proper
 
 ## Stack
 
-<sub><strong>Frontend</strong></sub><br>
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript_ES2022-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PWA](https://img.shields.io/badge/PWA_Service_Worker-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
-![Responsive](https://img.shields.io/badge/Responsive_Mobile_First-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)
-
-<sub><strong>Backend &amp; Databases</strong></sub><br>
-![Python](https://img.shields.io/badge/Python_3.11-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask_3.1-000000?style=flat-square&logo=flask&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![openpyxl](https://img.shields.io/badge/openpyxl-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-
-<sub><strong>Auth &amp; security</strong></sub><br>
-![OAuth](https://img.shields.io/badge/OAuth_2.1_+_PKCE-3C4F76?style=flat-square&logo=auth0&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT_ES256-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![RBAC](https://img.shields.io/badge/Role_Guards-B32D2D?style=flat-square&logo=shield&logoColor=white)
-![Rate Limit](https://img.shields.io/badge/Rate_Limiting-525252?style=flat-square&logo=traefikproxy&logoColor=white)
-
-<sub><strong>Tooling &amp; ops</strong></sub><br>
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Node](https://img.shields.io/badge/Node.js_Build_Step-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![PythonAnywhere](https://img.shields.io/badge/PythonAnywhere-1E1E1E?style=flat-square&logo=pythonanywhere&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ---
 
